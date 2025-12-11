@@ -1,0 +1,16 @@
+{
+  "name": "zara-shopping-cypress",
+  "version": "1.0.0",
+  "description": "Full shopping flow automation with Cypress",
+  "main": "cypress/e2e/ShoppingTest.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^12.17.4",
+    "cypress-xpath": "^2.0.1"
+  }
+}
